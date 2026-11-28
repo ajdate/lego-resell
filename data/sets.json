@@ -253220,26 +253220,30 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 33,
-          "trend": "stable"
+          "estimatedValue": 456,
+          "trend": "stable",
+          "qtySold": 0
         },
         "complete": {
-          "estimatedValue": 23,
-          "trend": "stable"
+          "estimatedValue": 319,
+          "trend": "stable",
+          "qtySold": 4
         },
         "incomplete": {
-          "estimatedValue": 13,
+          "estimatedValue": 182,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 33,
-          "recommendedListPrice": 36,
+          "estimatedValue": 456,
+          "recommendedListPrice": 492,
           "recommendation": "SELL",
-          "reasoning": "Vintage retired set with nostalgic collector demand"
+          "reasoning": "Retired set with real secondary-market sales on BrickLink"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-11-28"
     },
     {
       "number": "4852",
@@ -412972,26 +412976,30 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 20,
-          "trend": "stable"
+          "estimatedValue": 108,
+          "trend": "stable",
+          "qtySold": 4
         },
         "complete": {
-          "estimatedValue": 13,
-          "trend": "stable"
+          "estimatedValue": 33,
+          "trend": "stable",
+          "qtySold": 9
         },
         "incomplete": {
-          "estimatedValue": 5,
+          "estimatedValue": 19,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 20,
-          "recommendedListPrice": 22,
+          "estimatedValue": 108,
+          "recommendedListPrice": 117,
           "recommendation": "SELL",
-          "reasoning": "Vintage retired set with nostalgic collector demand"
+          "reasoning": "Retired set with real secondary-market sales on BrickLink"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-11-28"
     },
     {
       "number": "6451545",
@@ -473524,26 +473532,30 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 11,
-          "trend": "stable"
+          "estimatedValue": 162,
+          "trend": "stable",
+          "qtySold": 3
         },
         "complete": {
-          "estimatedValue": 7,
-          "trend": "stable"
+          "estimatedValue": 45,
+          "trend": "stable",
+          "qtySold": 19
         },
         "incomplete": {
-          "estimatedValue": 3,
+          "estimatedValue": 26,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 11,
-          "recommendedListPrice": 12,
+          "estimatedValue": 162,
+          "recommendedListPrice": 175,
           "recommendation": "SELL",
-          "reasoning": "Vintage retired set with nostalgic collector demand"
+          "reasoning": "Retired set with real secondary-market sales on BrickLink"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-11-28"
     },
     {
       "number": "71211",
