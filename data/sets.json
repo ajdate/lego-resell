@@ -505380,26 +505380,30 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 37,
-          "trend": "stable"
+          "estimatedValue": 127,
+          "trend": "stable",
+          "qtySold": 8
         },
         "complete": {
-          "estimatedValue": 26,
-          "trend": "stable"
+          "estimatedValue": 70,
+          "trend": "stable",
+          "qtySold": 20
         },
         "incomplete": {
-          "estimatedValue": 15,
+          "estimatedValue": 40,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 37,
-          "recommendedListPrice": 41,
+          "estimatedValue": 127,
+          "recommendedListPrice": 137,
           "recommendation": "SELL",
-          "reasoning": "Retired set with modest collector demand"
+          "reasoning": "Retired set with real secondary-market sales on BrickLink"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-11-30"
     },
     {
       "number": "75283",
