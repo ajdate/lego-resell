@@ -232,6 +232,12 @@ let failStreak = 0;
 // undo those, so they aren't marked "no sales" for 25 days.
 const emptyStreak = [];
 const MAX_EMPTY_STREAK = 25;
+// BrickLink refusals come in spells (outages, brief throttling). After this many
+// refused sets in a row, pause and try again rather than losing the night.
+const MAX_FAIL_STREAK = 10;
+const PAUSE_MINUTES = 15;
+const MAX_PAUSES = 3;
+let pauses = 0;
 
 try {
   for (const set of queue) {
@@ -246,10 +252,16 @@ try {
     if (guides === "failed") {
       // Leave the set as it is; it'll be tried again next run
       failed++;
-      if (++failStreak >= MAX_EMPTY_STREAK) {
-        const err = new Error(`${MAX_EMPTY_STREAK} sets in a row were refused by BrickLink — try again later.`);
-        err.fatal = true;
-        throw err;
+      if (++failStreak >= MAX_FAIL_STREAK) {
+        if (pauses >= MAX_PAUSES) {
+          const err = new Error(`BrickLink kept refusing after ${MAX_PAUSES} pauses — try again later.`);
+          err.fatal = true;
+          throw err;
+        }
+        pauses++;
+        console.log(`  ${MAX_FAIL_STREAK} sets in a row refused — pausing ${PAUSE_MINUTES} min (pause ${pauses} of ${MAX_PAUSES})`);
+        await new Promise((r) => setTimeout(r, PAUSE_MINUTES * 60_000));
+        failStreak = 0;
       }
       if (DRY_RUN) console.log(`${set.number} ${set.name}: BrickLink refused the request — will retry next run`);
       continue;
