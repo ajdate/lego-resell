@@ -510780,26 +510780,30 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 52,
-          "trend": "stable"
+          "estimatedValue": 79,
+          "trend": "stable",
+          "qtySold": 6
         },
         "complete": {
-          "estimatedValue": 36,
-          "trend": "stable"
+          "estimatedValue": 55,
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
-          "estimatedValue": 21,
+          "estimatedValue": 31,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 52,
-          "recommendedListPrice": 57,
+          "estimatedValue": 79,
+          "recommendedListPrice": 85,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-02"
     },
     {
       "number": "75425",
@@ -510814,26 +510818,30 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 100,
-          "trend": "stable"
+          "estimatedValue": 105,
+          "trend": "stable",
+          "qtySold": 8
         },
         "complete": {
-          "estimatedValue": 70,
-          "trend": "stable"
+          "estimatedValue": 74,
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
-          "estimatedValue": 40,
+          "estimatedValue": 42,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 100,
-          "recommendedListPrice": 110,
+          "estimatedValue": 105,
+          "recommendedListPrice": 113,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-02"
     },
     {
       "number": "75426",
