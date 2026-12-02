@@ -138,11 +138,18 @@ async function siteGuides(setNumber) {
     throw err;
   }
   // ok === false means BrickLink refused the request: report it, don't treat as no sales
-  if (body.sealed?.ok === false || body.used?.ok === false) return "failed";
+  if (body.sealed?.ok === false || body.used?.ok === false) {
+    const reason = body.sealed?.refusal ?? body.used?.refusal;
+    if (reason && reason !== lastRefusal) console.log(`  BrickLink refused ${setNumber}: ${reason}`);
+    lastRefusal = reason;
+    return "failed";
+  }
   const toGuide = (band) =>
     band?.avgPrice != null ? { avg_price: band.avgPrice, unit_quantity: band.qtySold ?? 0 } : null;
   return [toGuide(body.sealed), toGuide(body.used)];
 }
+
+let lastRefusal = null;
 
 async function getGuides(setNumber) {
   if (!HAS_KEYS) return siteGuides(setNumber);

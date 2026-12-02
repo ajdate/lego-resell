@@ -108,7 +108,7 @@ export async function GET(request: NextRequest) {
   }
 
   type BLGuide = {
-    meta?: { code?: number };
+    meta?: { code?: number; message?: string; description?: string };
     data?: {
       avg_price?: string;
       min_price?: string;
@@ -129,6 +129,10 @@ export async function GET(request: NextRequest) {
       fallback,
       // false = BrickLink refused the request (not the same as no sales)
       ok: guide?.meta?.code === 200,
+      // BrickLink's reason when it refuses, for the nightly job's log
+      ...(guide?.meta?.code === 200
+        ? {}
+        : { refusal: [guide?.meta?.code, guide?.meta?.message, guide?.meta?.description].filter(Boolean).join(" ") || "no response" }),
     };
   }
 
