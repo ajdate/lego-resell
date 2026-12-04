@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import type { Analysis } from "@/lib/analyze";
 import type { EbayRegion, EbaySalesResponse } from "@/lib/ebay-sales";
-import { ebayActiveSearchUrl, ebaySoldSearchUrl } from "@/lib/ebay-sales";
+import { averageListedPriceAud, ebayActiveSearchUrl, ebaySoldSearchUrl, listingsForCondition } from "@/lib/ebay-sales";
 import { fetchEbaySales } from "@/lib/ebay-sales-client";
 import { useCurrency } from "@/src/lib/currencyContext";
 
@@ -85,10 +85,10 @@ export function EbayRecentSalesSection({ analysis }: { analysis: Analysis }) {
       ? "Estimated comps when live eBay data is unavailable"
       : undefined;
 
-  const avgPrice =
-    data.averageListedPriceAud != null && data.averageListedPriceAud > 0
-      ? data.averageListedPriceAud
-      : null;
+  // Average only the listings in the condition being viewed
+  const sealedView = analysis.condition === "sealed" || analysis.condition === "damaged-box";
+  const matching = listingsForCondition(data.listings, sealedView);
+  const avgPrice = averageListedPriceAud(matching);
 
   return (
     <div className="mt-5 border-t border-white/8 pt-5">
@@ -129,10 +129,10 @@ export function EbayRecentSalesSection({ analysis }: { analysis: Analysis }) {
       )}
       {isActiveBrowse && avgPrice != null && (
         <p className="mt-3 text-sm font-semibold text-white">
-          Avg listed price:{" "}
+          Avg listed price ({sealedView ? "new" : "used"}):{" "}
           <span className="text-[#f59e0b]">{formatPrice(avgPrice)}</span>
           <span className="ml-1.5 text-xs font-normal text-zinc-500">
-            ({data.listings.length} listings below)
+            ({matching.length} of the listings below)
           </span>
         </p>
       )}

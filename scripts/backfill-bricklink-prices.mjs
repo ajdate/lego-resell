@@ -49,6 +49,7 @@ const MIN_PIECES = 150;
 const MIN_YEAR = 1990;
 const MIN_SALES = 3; // ignore averages from fewer sales
 const RECHECK_DAYS = 25;
+const NOT_FOUND_RECHECK_DAYS = 90; // sets BrickLink doesn't list: look again after this long
 const SETS_PATH = "data/sets.json";
 
 const {
@@ -137,6 +138,8 @@ async function siteGuides(setNumber) {
     err.fatal = true;
     throw err;
   }
+  // 404 = BrickLink has no catalogue entry for this number (promos, gear, odd codes)
+  if ([body.sealed, body.used].some((b) => b?.refusal?.startsWith("404"))) return "notFound";
   // ok === false means BrickLink refused the request: report it, don't treat as no sales
   if (body.sealed?.ok === false || body.used?.ok === false) {
     const reason = body.sealed?.refusal ?? body.used?.refusal;
@@ -195,6 +198,8 @@ const recheckCutoff = Date.now() - RECHECK_DAYS * 86400000;
 
 const isManual = (s) => !s.dataSource || String(s.dataSource).startsWith("Manual");
 const recentlyPriced = (s) => s.priceUpdated && new Date(s.priceUpdated).getTime() > recheckCutoff;
+const recentlyNotFound = (s) =>
+  s.notOnBrickLink && new Date(s.notOnBrickLink).getTime() > Date.now() - NOT_FOUND_RECHECK_DAYS * 86400000;
 
 const userSets = new Set([
   ...(await supabaseSetNumbers("portfolio")),
@@ -208,7 +213,7 @@ const worthPricing = (s) =>
   ((s.pieces ?? 0) >= MIN_PIECES && (s.year ?? 0) >= MIN_YEAR);
 
 const queue = sets
-  .filter((s) => (INCLUDE_MANUAL || !isManual(s)) && !recentlyPriced(s) && worthPricing(s))
+  .filter((s) => (INCLUDE_MANUAL || !isManual(s)) && !recentlyPriced(s) && !recentlyNotFound(s) && worthPricing(s))
   .sort(
     (a, b) =>
       Number(userSets.has(b.number)) - Number(userSets.has(a.number)) ||
@@ -226,6 +231,7 @@ let updated = 0;
 let noSales = 0;
 let processed = 0;
 let failed = 0;
+let notFound = 0;
 let failStreak = 0;
 // A long run of sets with no data at all usually means BrickLink is
 // refusing requests (e.g. a lockout), not that nothing sold. Stop and
@@ -245,9 +251,18 @@ try {
     const before = set.pricing?.sealed?.estimatedValue;
     const snapshot = { priceSource: set.priceSource, priceUpdated: set.priceUpdated };
     let guides = await getGuides(set.number);
-    if (guides === "failed") {
+    if (guides === "failed" || guides === "notFound") {
       await new Promise((r) => setTimeout(r, 2000));
       guides = await getGuides(set.number);
+    }
+    if (guides === "notFound") {
+      // Not found twice in a row: skip it on later runs instead of retrying nightly
+      set.notOnBrickLink = today;
+      notFound++;
+      processed++;
+      failStreak = 0;
+      if (DRY_RUN) console.log(`${set.number} ${set.name}: not on BrickLink — skipped for ${NOT_FOUND_RECHECK_DAYS} days`);
+      continue;
     }
     if (guides === "failed") {
       // Leave the set as it is; it'll be tried again next run
@@ -338,7 +353,7 @@ try {
 } finally {
   save();
   const remaining = queue.length - processed;
-  console.log(`\nChecked ${processed} sets: ${updated} updated with real sold prices, ${noSales} had too few sales${failed ? `, ${failed} refused by BrickLink (retried next run)` : ""}.`);
+  console.log(`\nChecked ${processed} sets: ${updated} updated with real sold prices, ${noSales} had too few sales${notFound ? `, ${notFound} not on BrickLink (skipped for ${NOT_FOUND_RECHECK_DAYS} days)` : ""}${failed ? `, ${failed} refused by BrickLink (retried next run)` : ""}.`);
   console.log(`API calls used: ${callsMade}. Remaining to price: ${remaining}${remaining > 0 ? " — run again tomorrow." : "."}`);
   if (!DRY_RUN && processed > 0) console.log('Next: git add data/sets.json && git commit -m "BrickLink price backfill" && git push');
 }

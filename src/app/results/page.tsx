@@ -79,6 +79,7 @@ import {
 
 import { useRouter } from "next/navigation";
 import { hasVerifiedPrice, isVintageSet, MIN_SALES_FOR_PRICE } from "@/lib/price-confidence";
+import { averageListedPriceAud, listingsForCondition, type EbaySaleListing } from "@/lib/ebay-sales";
 
 const BL_REGION_KEY = "bv_bricklink_region";
 
@@ -157,7 +158,7 @@ function ResultsContent() {
     } catch {}
   }
   const [priceSource, setPriceSource] = useState<"bricklink" | "ebay">("bricklink");
-  const [ebayAvgPrice, setEbayAvgPrice] = useState<number | null>(null);
+  const [ebayListings, setEbayListings] = useState<EbaySaleListing[] | null>(null);
   const [ebayLoading, setEbayLoading] = useState(false);
   const { formatPrice } = useCurrency();
 
@@ -427,6 +428,10 @@ function ResultsContent() {
   const isSealedView =
     analysis.condition === "sealed" || analysis.condition === "damaged-box";
   const selectedBand = isSealedView ? bricklinkData?.sealed : bricklinkData?.used;
+  // eBay average from listings in the condition being viewed only
+  const ebayAvgPrice = ebayListings
+    ? averageListedPriceAud(listingsForCondition(ebayListings, isSealedView))
+    : null;
   const hasSales = (b?: BrickLinkPriceBand | null) =>
     b?.avgPrice != null && (b.qtySold ?? 0) >= MIN_SALES_FOR_PRICE;
   const catalogueVerified = hasVerifiedPrice(analysis.set);
@@ -483,17 +488,13 @@ function ResultsContent() {
 
   async function handlePriceSourceToggle(source: "bricklink" | "ebay") {
     setPriceSource(source);
-    if (source === "ebay" && ebayAvgPrice === null && !ebayLoading) {
+    if (source === "ebay" && ebayListings === null && !ebayLoading) {
       setEbayLoading(true);
       try {
         if (!analysis) return;
         const res = await fetch(`/api/ebay-sales?setNumber=${encodeURIComponent(analysis.set.number)}&region=AU`);
         const data = await res.json();
-        const listings: Array<{priceAud: number}> = data.listings ?? [];
-        if (listings.length > 0) {
-          const avg = listings.reduce((sum: number, l: {priceAud: number}) => sum + l.priceAud, 0) / listings.length;
-          setEbayAvgPrice(Math.round(avg));
-        }
+        setEbayListings(data.listings ?? []);
       } catch {}
       setEbayLoading(false);
     }
@@ -632,6 +633,11 @@ function ResultsContent() {
             </button>
           </div>
         </div>
+        {priceSource === "ebay" && ebayListings && ebayAvgPrice == null && (
+          <p className="mt-2 text-xs text-zinc-500">
+            No {isSealedView ? "new" : "used"} listings on eBay AU right now, so this shows BrickLink.
+          </p>
+        )}
 
         <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
           {noPriceData || checkingPrice ? (
@@ -653,8 +659,8 @@ function ResultsContent() {
           <>
           <StatCard
             label={
-              priceSource === "ebay"
-                ? "eBay avg price"
+              priceSource === "ebay" && ebayAvgPrice != null
+                ? `eBay avg price (${isSealedView ? "new" : "used"})`
                 : useLiveBrickLinkPrice && listingsFallback
                   ? "BrickLink asking price"
                   : useLiveBrickLinkPrice
@@ -664,7 +670,7 @@ function ResultsContent() {
           >
             <DualPrice audAmount={displayEstimatedValue} size="lg" />
             <p className="mt-1 text-xs text-white/40">
-              {priceSource === "ebay"
+              {priceSource === "ebay" && ebayAvgPrice != null
                 ? "Active listings · asking price"
                 : useLiveBrickLinkPrice && usedFallback
                   ? "Based on used sales. Not enough sealed sales."

@@ -35,7 +35,8 @@ export async function GET(request: NextRequest) {
   ) {
     let result = await fetchBLPriceOnce(condition, scope, guideType);
     for (const pause of [500, 1200]) {
-      if (result?.meta?.code === 200) break;
+      // 404 = not in BrickLink's catalogue; retrying won't change that
+      if (result?.meta?.code === 200 || result?.meta?.code === 404) break;
       await new Promise((r) => setTimeout(r, pause));
       result = await fetchBLPriceOnce(condition, scope, guideType);
     }

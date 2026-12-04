@@ -88,6 +88,14 @@ export function averageListedPriceAud(
   return Math.round(sum / listings.length);
 }
 
+/** Listings in the condition being viewed: sealed = New, used = any Used grade. */
+export function listingsForCondition<T extends Pick<EbaySaleListing, "condition">>(
+  listings: T[],
+  sealed: boolean,
+): T[] {
+  return listings.filter((l) => (sealed ? l.condition === "NEW" : l.condition.startsWith("USED")));
+}
+
 const EBAY_APP_ID = process.env.EBAY_APP_ID ?? "";
 const EBAY_CERT_ID = process.env.EBAY_CERT_ID ?? "";
 const EBAY_SANDBOX = process.env.EBAY_SANDBOX === "true";
