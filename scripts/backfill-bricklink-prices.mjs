@@ -14,10 +14,12 @@
  * .env.local; otherwise through the live site's /api/bricklink-prices route,
  * which holds the keys on Vercel (override with --site=https://…).
  *
- * Only sets with 150+ pieces from 1990 onwards, plus any set a user holds;
+ * Only sets with 150+ pieces from 1990 onwards, then smaller and older sets
+ * down to 50 pieces, plus any set a user holds;
  * pass --all to include small sets (polybags, key chains, minifig packs).
  *
- * Order: sets in users' portfolios/watchlists → retired sets → biggest sets.
+ * Order: sets in users' portfolios/watchlists → 150+ pieces from 1990 → older
+ * 150+ piece sets → 100+ pieces → 50+ pieces; within each, retired then biggest.
  * Hand-researched sets (dataSource "Manual…" or none) are skipped unless
  * --include-manual is passed.
  */
@@ -47,6 +49,7 @@ const INCLUDE_MANUAL = Boolean(args["include-manual"]);
 const ALL_SETS = Boolean(args.all);
 const MIN_PIECES = 150;
 const MIN_YEAR = 1990;
+const MIN_PIECES_EXTENDED = 50; // after the main group: smaller and pre-1990 sets
 const MIN_SALES = 3; // ignore averages from fewer sales
 const RECHECK_DAYS = 25;
 const NOT_FOUND_RECHECK_DAYS = 90; // sets BrickLink doesn't list: look again after this long
@@ -210,17 +213,25 @@ console.log(`Sets in users' portfolios/watchlists: ${userSets.size}`);
 const worthPricing = (s) =>
   ALL_SETS ||
   userSets.has(s.number) ||
-  ((s.pieces ?? 0) >= MIN_PIECES && (s.year ?? 0) >= MIN_YEAR);
+  (s.pieces ?? 0) >= MIN_PIECES_EXTENDED;
+
+// Lower tier = priced first
+const tier = (s) =>
+  userSets.has(s.number) ? 0
+  : (s.pieces ?? 0) >= MIN_PIECES && (s.year ?? 0) >= MIN_YEAR ? 1
+  : (s.pieces ?? 0) >= MIN_PIECES ? 2
+  : (s.pieces ?? 0) >= 100 ? 3
+  : 4;
 
 const queue = sets
   .filter((s) => (INCLUDE_MANUAL || !isManual(s)) && !recentlyPriced(s) && !recentlyNotFound(s) && worthPricing(s))
   .sort(
     (a, b) =>
-      Number(userSets.has(b.number)) - Number(userSets.has(a.number)) ||
+      tier(a) - tier(b) ||
       Number(Boolean(b.retired)) - Number(Boolean(a.retired)) ||
       (b.pieces ?? 0) - (a.pieces ?? 0),
   );
-console.log(`To price: ${queue.length} sets${ALL_SETS ? "" : ` (${MIN_PIECES}+ pieces, ${MIN_YEAR}+; --all for the rest)`} · this run: up to ${Math.floor(CALL_LIMIT / CALLS_PER_SET)}${DRY_RUN ? " · DRY RUN" : ""}\n`);
+console.log(`To price: ${queue.length} sets${ALL_SETS ? "" : ` (${MIN_PIECES_EXTENDED}+ pieces; --all for the rest)`} · this run: up to ${Math.floor(CALL_LIMIT / CALLS_PER_SET)}${DRY_RUN ? " · DRY RUN" : ""}\n`);
 
 function save() {
   if (DRY_RUN) return;
