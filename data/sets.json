@@ -125,24 +125,24 @@
       "retired": true,
       "pricing": {
         "sealed": {
-          "estimatedValue": 1566,
+          "estimatedValue": 1579,
           "trend": "rising",
-          "qtySold": 79
+          "qtySold": 83
         },
         "complete": {
-          "estimatedValue": 1226,
+          "estimatedValue": 1230,
           "trend": "stable",
-          "qtySold": 24
+          "qtySold": 20
         },
         "incomplete": {
-          "estimatedValue": 699,
+          "estimatedValue": 701,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 1566,
-          "recommendedListPrice": 1691,
+          "estimatedValue": 1579,
+          "recommendedListPrice": 1705,
           "recommendation": "SELL",
           "reasoning": "Retired set with real secondary-market sales on BrickLink"
         }
@@ -150,7 +150,7 @@
       "retiringSoon": false,
       "lastUpdated": "2026-11-13",
       "priceSource": "BrickLink sold, last 6 months",
-      "priceUpdated": "2026-11-14"
+      "priceUpdated": "2026-12-09"
     },
     {
       "number": "75252",
@@ -18285,30 +18285,30 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 819,
+          "estimatedValue": 853,
           "trend": "stable",
-          "qtySold": 23
+          "qtySold": 25
         },
         "complete": {
-          "estimatedValue": 633,
+          "estimatedValue": 648,
           "trend": "stable",
-          "qtySold": 9
+          "qtySold": 10
         },
         "incomplete": {
-          "estimatedValue": 361,
+          "estimatedValue": 369,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 819,
-          "recommendedListPrice": 885,
+          "estimatedValue": 853,
+          "recommendedListPrice": 921,
           "recommendation": "SELL",
           "reasoning": "Retired set with real secondary-market sales on BrickLink"
         }
       },
       "priceSource": "BrickLink sold, last 6 months",
-      "priceUpdated": "2026-11-14"
+      "priceUpdated": "2026-12-09"
     },
     {
       "number": "10295",
