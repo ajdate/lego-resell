@@ -22675,7 +22675,9 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "No recent BrickLink sales — estimated",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "10454",
@@ -22743,7 +22745,9 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "No recent BrickLink sales — estimated",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "10456",
@@ -98915,12 +98919,14 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 7,
-          "trend": "stable"
+          "estimatedValue": 6,
+          "trend": "stable",
+          "qtySold": 68
         },
         "complete": {
           "estimatedValue": 4,
-          "trend": "stable"
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
           "estimatedValue": 2,
@@ -98929,12 +98935,14 @@
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 7,
-          "recommendedListPrice": 7,
+          "estimatedValue": 6,
+          "recommendedListPrice": 6,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "2424",
@@ -125615,12 +125623,14 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 7,
-          "trend": "stable"
+          "estimatedValue": 5,
+          "trend": "stable",
+          "qtySold": 27
         },
         "complete": {
           "estimatedValue": 4,
-          "trend": "stable"
+          "trend": "stable",
+          "qtySold": 1
         },
         "incomplete": {
           "estimatedValue": 2,
@@ -125629,12 +125639,14 @@
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 7,
-          "recommendedListPrice": 7,
+          "estimatedValue": 5,
+          "recommendedListPrice": 5,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "30636",
@@ -126191,26 +126203,30 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 8,
-          "trend": "stable"
+          "estimatedValue": 6,
+          "trend": "stable",
+          "qtySold": 165
         },
         "complete": {
           "estimatedValue": 5,
-          "trend": "stable"
+          "trend": "stable",
+          "qtySold": 4
         },
         "incomplete": {
-          "estimatedValue": 2,
+          "estimatedValue": 3,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 8,
-          "recommendedListPrice": 8,
+          "estimatedValue": 6,
+          "recommendedListPrice": 6,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "30652",
@@ -126843,12 +126859,14 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 7,
-          "trend": "stable"
+          "estimatedValue": 6,
+          "trend": "stable",
+          "qtySold": 40
         },
         "complete": {
           "estimatedValue": 4,
-          "trend": "stable"
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
           "estimatedValue": 2,
@@ -126857,12 +126875,14 @@
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 7,
-          "recommendedListPrice": 7,
+          "estimatedValue": 6,
+          "recommendedListPrice": 6,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "30670",
@@ -127021,12 +127041,14 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 8,
-          "trend": "stable"
+          "estimatedValue": 5,
+          "trend": "stable",
+          "qtySold": 23
         },
         "complete": {
-          "estimatedValue": 5,
-          "trend": "stable"
+          "estimatedValue": 4,
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
           "estimatedValue": 2,
@@ -127035,12 +127057,14 @@
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 8,
-          "recommendedListPrice": 8,
+          "estimatedValue": 5,
+          "recommendedListPrice": 5,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "30675",
@@ -127191,12 +127215,14 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 7,
-          "trend": "stable"
+          "estimatedValue": 6,
+          "trend": "stable",
+          "qtySold": 158
         },
         "complete": {
           "estimatedValue": 4,
-          "trend": "stable"
+          "trend": "stable",
+          "qtySold": 2
         },
         "incomplete": {
           "estimatedValue": 2,
@@ -127205,12 +127231,14 @@
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 7,
-          "recommendedListPrice": 7,
+          "estimatedValue": 6,
+          "recommendedListPrice": 6,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "30680",
@@ -127589,12 +127617,14 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 8,
-          "trend": "stable"
+          "estimatedValue": 5,
+          "trend": "stable",
+          "qtySold": 33
         },
         "complete": {
-          "estimatedValue": 5,
-          "trend": "stable"
+          "estimatedValue": 4,
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
           "estimatedValue": 2,
@@ -127603,12 +127633,14 @@
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 8,
-          "recommendedListPrice": 8,
+          "estimatedValue": 5,
+          "recommendedListPrice": 5,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "30692",
@@ -127729,12 +127761,14 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 7,
-          "trend": "stable"
+          "estimatedValue": 5,
+          "trend": "stable",
+          "qtySold": 17
         },
         "complete": {
           "estimatedValue": 4,
-          "trend": "stable"
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
           "estimatedValue": 2,
@@ -127743,12 +127777,14 @@
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 7,
-          "recommendedListPrice": 7,
+          "estimatedValue": 5,
+          "recommendedListPrice": 5,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "30696",
@@ -127797,12 +127833,14 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 7,
-          "trend": "stable"
+          "estimatedValue": 5,
+          "trend": "stable",
+          "qtySold": 15
         },
         "complete": {
           "estimatedValue": 4,
-          "trend": "stable"
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
           "estimatedValue": 2,
@@ -127811,12 +127849,14 @@
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 7,
-          "recommendedListPrice": 7,
+          "estimatedValue": 5,
+          "recommendedListPrice": 5,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "30698",
@@ -127831,12 +127871,14 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 7,
-          "trend": "stable"
+          "estimatedValue": 5,
+          "trend": "stable",
+          "qtySold": 54
         },
         "complete": {
           "estimatedValue": 4,
-          "trend": "stable"
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
           "estimatedValue": 2,
@@ -127845,12 +127887,14 @@
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 7,
-          "recommendedListPrice": 7,
+          "estimatedValue": 5,
+          "recommendedListPrice": 5,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "30699",
@@ -128289,12 +128333,14 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 7,
-          "trend": "stable"
+          "estimatedValue": 5,
+          "trend": "stable",
+          "qtySold": 51
         },
         "complete": {
           "estimatedValue": 4,
-          "trend": "stable"
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
           "estimatedValue": 2,
@@ -128303,12 +128349,14 @@
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 7,
-          "recommendedListPrice": 7,
+          "estimatedValue": 5,
+          "recommendedListPrice": 5,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "30713",
@@ -128685,12 +128733,14 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 8,
-          "trend": "stable"
+          "estimatedValue": 5,
+          "trend": "stable",
+          "qtySold": 27
         },
         "complete": {
-          "estimatedValue": 5,
-          "trend": "stable"
+          "estimatedValue": 4,
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
           "estimatedValue": 2,
@@ -128699,12 +128749,14 @@
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 8,
-          "recommendedListPrice": 8,
+          "estimatedValue": 5,
+          "recommendedListPrice": 5,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "30722",
@@ -256838,7 +256890,9 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "No recent BrickLink sales — estimated",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "45829",
@@ -319333,7 +319387,9 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "No recent BrickLink sales — estimated",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "5007946",
@@ -325018,7 +325074,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "5009052",
@@ -325052,7 +325109,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "5009068",
@@ -333214,7 +333272,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "5010097",
@@ -364532,7 +364591,9 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "No recent BrickLink sales — estimated",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "5702016590623",
@@ -430433,7 +430494,9 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "No recent BrickLink sales — estimated",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "6502",
@@ -433398,7 +433461,9 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "No recent BrickLink sales — estimated",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "6532689",
@@ -433466,7 +433531,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "6533",
@@ -436492,7 +436558,9 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "No recent BrickLink sales — estimated",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "6565145",
@@ -437812,7 +437880,9 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "No recent BrickLink sales — estimated",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "6573699",
@@ -437846,7 +437916,9 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "No recent BrickLink sales — estimated",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "65743",
@@ -438812,7 +438884,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "6582",
@@ -440216,7 +440289,9 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "No recent BrickLink sales — estimated",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "6596",
@@ -442434,7 +442509,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "66143",
@@ -446677,7 +446753,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "6626049",
@@ -500893,26 +500970,30 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 8,
-          "trend": "stable"
+          "estimatedValue": 21,
+          "trend": "stable",
+          "qtySold": 8
         },
         "complete": {
-          "estimatedValue": 5,
-          "trend": "stable"
+          "estimatedValue": 15,
+          "trend": "stable",
+          "qtySold": 2
         },
         "incomplete": {
-          "estimatedValue": 2,
+          "estimatedValue": 9,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 8,
-          "recommendedListPrice": 8,
+          "estimatedValue": 21,
+          "recommendedListPrice": 23,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "71780",
@@ -502545,26 +502626,30 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 7,
-          "trend": "stable"
+          "estimatedValue": 12,
+          "trend": "stable",
+          "qtySold": 10
         },
         "complete": {
-          "estimatedValue": 4,
-          "trend": "stable"
+          "estimatedValue": 8,
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
-          "estimatedValue": 2,
+          "estimatedValue": 5,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 7,
-          "recommendedListPrice": 7,
+          "estimatedValue": 12,
+          "recommendedListPrice": 13,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "71824",
@@ -502579,26 +502664,30 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 8,
-          "trend": "stable"
+          "estimatedValue": 13,
+          "trend": "stable",
+          "qtySold": 12
         },
         "complete": {
-          "estimatedValue": 5,
-          "trend": "stable"
+          "estimatedValue": 9,
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
-          "estimatedValue": 2,
+          "estimatedValue": 5,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 8,
-          "recommendedListPrice": 8,
+          "estimatedValue": 13,
+          "recommendedListPrice": 14,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "71826",
@@ -503517,26 +503606,30 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 7,
-          "trend": "stable"
+          "estimatedValue": 16,
+          "trend": "stable",
+          "qtySold": 5
         },
         "complete": {
-          "estimatedValue": 4,
-          "trend": "stable"
+          "estimatedValue": 11,
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
-          "estimatedValue": 2,
+          "estimatedValue": 6,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 7,
-          "recommendedListPrice": 7,
+          "estimatedValue": 16,
+          "recommendedListPrice": 17,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "71851",
@@ -547927,26 +548020,30 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 7,
-          "trend": "stable"
+          "estimatedValue": 32,
+          "trend": "stable",
+          "qtySold": 5
         },
         "complete": {
-          "estimatedValue": 4,
-          "trend": "stable"
+          "estimatedValue": 22,
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
-          "estimatedValue": 2,
+          "estimatedValue": 13,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 7,
-          "recommendedListPrice": 7,
+          "estimatedValue": 32,
+          "recommendedListPrice": 35,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "76265",
@@ -584383,7 +584480,9 @@
           "recommendation": "SELL",
           "reasoning": "Vintage retired set with nostalgic collector demand"
         }
-      }
+      },
+      "priceSource": "No recent BrickLink sales — estimated",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "8209",
@@ -655658,12 +655757,14 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 7,
-          "trend": "stable"
+          "estimatedValue": 6,
+          "trend": "stable",
+          "qtySold": 31
         },
         "complete": {
           "estimatedValue": 4,
-          "trend": "stable"
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
           "estimatedValue": 2,
@@ -655672,12 +655773,14 @@
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 7,
-          "recommendedListPrice": 7,
+          "estimatedValue": 6,
+          "recommendedListPrice": 6,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "912406",
@@ -713775,7 +713878,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "EG00131",
@@ -746640,7 +746744,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "TROY",
@@ -760980,7 +761085,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "66815",
@@ -783698,7 +783804,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "6644876",
@@ -783868,7 +783975,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "6668941",
@@ -784106,7 +784214,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "6680481",
@@ -788538,7 +788647,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "L0001071",
@@ -791980,26 +792090,30 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 30,
-          "trend": "stable"
+          "estimatedValue": 17,
+          "trend": "stable",
+          "qtySold": 11
         },
         "complete": {
-          "estimatedValue": 21,
-          "trend": "stable"
+          "estimatedValue": 12,
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
-          "estimatedValue": 12,
+          "estimatedValue": 7,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 30,
-          "recommendedListPrice": 33,
+          "estimatedValue": 17,
+          "recommendedListPrice": 18,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "2D001185",
@@ -795765,7 +795879,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "6575864",
@@ -795935,7 +796050,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "6599702",
@@ -796039,7 +796155,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "6644886",
@@ -796107,7 +796224,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "6644896",
@@ -796417,7 +796535,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "6695501",
@@ -797833,26 +797952,30 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 30,
-          "trend": "stable"
+          "estimatedValue": 6,
+          "trend": "stable",
+          "qtySold": 22
         },
         "complete": {
-          "estimatedValue": 21,
-          "trend": "stable"
+          "estimatedValue": 4,
+          "trend": "stable",
+          "qtySold": 0
         },
         "incomplete": {
-          "estimatedValue": 12,
+          "estimatedValue": 2,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 30,
-          "recommendedListPrice": 33,
+          "estimatedValue": 6,
+          "recommendedListPrice": 6,
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "BrickLink sold, last 6 months",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "L0002253",
@@ -820043,7 +820166,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "6648-2",
@@ -826732,7 +826856,9 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "priceSource": "No recent BrickLink sales — estimated",
+      "priceUpdated": "2026-12-16"
     },
     {
       "number": "71413-4",
@@ -826766,7 +826892,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "71413-5",
@@ -826904,7 +827031,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "71413-9",
@@ -834425,7 +834553,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "Build-a-Mini-2025",
@@ -835932,7 +836061,8 @@
           "recommendation": "HOLD",
           "reasoning": "Currently available at retail — monitor for retirement"
         }
-      }
+      },
+      "notOnBrickLink": "2026-12-16"
     },
     {
       "number": "DATABASE-2024",
