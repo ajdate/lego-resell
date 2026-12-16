@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import type { Analysis } from "@/lib/analyze";
 import type { EbayRegion, EbaySalesResponse } from "@/lib/ebay-sales";
-import { averageListedPriceAud, ebayActiveSearchUrl, ebaySoldSearchUrl, listingsForCondition } from "@/lib/ebay-sales";
+import { averageListedPriceAud, ebayActiveSearchUrl, ebayRegionForCurrency, ebaySoldSearchUrl, listingsForCondition } from "@/lib/ebay-sales";
 import { fetchEbaySales } from "@/lib/ebay-sales-client";
 import { useCurrency } from "@/src/lib/currencyContext";
 
@@ -35,12 +35,15 @@ function listingStatusLabel(
 }
 
 export function EbayRecentSalesSection({ analysis }: { analysis: Analysis }) {
-  const { formatPrice } = useCurrency();
-  const [ebayRegion, setEbayRegion] = useState<EbayRegion>("AU");
+  const { formatPrice, currency, isHydrated } = useCurrency();
+  // Default to the eBay site matching the user's currency until they pick one
+  const [pickedRegion, setEbayRegion] = useState<EbayRegion | null>(null);
+  const ebayRegion = pickedRegion ?? ebayRegionForCurrency(currency);
   const [data, setData] = useState<EbaySalesResponse | null>(null);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    if (!isHydrated) return; // wait for the saved currency, so we don't fetch AU first
     let cancelled = false;
     setLoading(true);
 
@@ -58,7 +61,7 @@ export function EbayRecentSalesSection({ analysis }: { analysis: Analysis }) {
     return () => {
       cancelled = true;
     };
-  }, [analysis.set.number, analysis.estimatedValue, ebayRegion]);
+  }, [analysis.set.number, analysis.estimatedValue, ebayRegion, isHydrated]);
 
   if (loading) {
     return (

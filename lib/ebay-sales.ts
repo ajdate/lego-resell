@@ -112,6 +112,13 @@ function ebayApiBase(): string {
 
 export type EbayRegion = "AU" | "US" | "UK";
 
+/** The eBay site closest to the user's display currency. */
+export function ebayRegionForCurrency(currency: string): EbayRegion {
+  if (currency === "GBP" || currency === "EUR") return "UK";
+  if (currency === "USD" || currency === "CAD") return "US";
+  return "AU";
+}
+
 export function ebayMarketplaceConfig(region: EbayRegion = "AU") {
   switch (region) {
     case "US":

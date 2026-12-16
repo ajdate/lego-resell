@@ -79,7 +79,7 @@ import {
 
 import { useRouter } from "next/navigation";
 import { hasVerifiedPrice, isVintageSet, MIN_SALES_FOR_PRICE } from "@/lib/price-confidence";
-import { averageListedPriceAud, listingsForCondition, type EbaySaleListing } from "@/lib/ebay-sales";
+import { averageListedPriceAud, ebayRegionForCurrency, listingsForCondition, type EbaySaleListing } from "@/lib/ebay-sales";
 
 const BL_REGION_KEY = "bv_bricklink_region";
 
@@ -160,7 +160,8 @@ function ResultsContent() {
   const [priceSource, setPriceSource] = useState<"bricklink" | "ebay">("bricklink");
   const [ebayListings, setEbayListings] = useState<EbaySaleListing[] | null>(null);
   const [ebayLoading, setEbayLoading] = useState(false);
-  const { formatPrice } = useCurrency();
+  const { formatPrice, currency } = useCurrency();
+  const ebayRegion = ebayRegionForCurrency(currency);
 
   const fetchAnalysis = useCallback(async () => {
     if (!setParam) {
@@ -492,7 +493,7 @@ function ResultsContent() {
       setEbayLoading(true);
       try {
         if (!analysis) return;
-        const res = await fetch(`/api/ebay-sales?setNumber=${encodeURIComponent(analysis.set.number)}&region=AU`);
+        const res = await fetch(`/api/ebay-sales?setNumber=${encodeURIComponent(analysis.set.number)}&region=${ebayRegion}`);
         const data = await res.json();
         setEbayListings(data.listings ?? []);
       } catch {}
@@ -635,7 +636,7 @@ function ResultsContent() {
         </div>
         {priceSource === "ebay" && ebayListings && ebayAvgPrice == null && (
           <p className="mt-2 text-xs text-zinc-500">
-            No {isSealedView ? "new" : "used"} listings on eBay AU right now, so this shows BrickLink.
+            No {isSealedView ? "new" : "used"} listings on eBay {ebayRegion} right now, so this shows BrickLink.
           </p>
         )}
 
