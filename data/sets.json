@@ -94587,7 +94587,7 @@
         }
       },
       "priceSource": "No recent BrickLink sales — estimated",
-      "priceUpdated": "2026-11-29"
+      "priceUpdated": "2026-12-25"
     },
     {
       "number": "220",
@@ -198306,7 +198306,7 @@
         }
       },
       "priceSource": "No recent BrickLink sales — estimated",
-      "priceUpdated": "2026-11-29"
+      "priceUpdated": "2026-12-25"
     },
     {
       "number": "41061",
@@ -484950,30 +484950,30 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 64,
+          "estimatedValue": 77,
           "trend": "stable",
-          "qtySold": 5
+          "qtySold": 7
         },
         "complete": {
-          "estimatedValue": 36,
+          "estimatedValue": 35,
           "trend": "stable",
-          "qtySold": 12
+          "qtySold": 13
         },
         "incomplete": {
-          "estimatedValue": 21,
+          "estimatedValue": 20,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 64,
-          "recommendedListPrice": 69,
+          "estimatedValue": 77,
+          "recommendedListPrice": 83,
           "recommendation": "SELL",
           "reasoning": "Retired set with real secondary-market sales on BrickLink"
         }
       },
       "priceSource": "BrickLink sold, last 6 months",
-      "priceUpdated": "2026-11-29"
+      "priceUpdated": "2026-12-25"
     },
     {
       "number": "70807",
@@ -523042,30 +523042,30 @@
       "dataSource": "Rebrickable",
       "pricing": {
         "sealed": {
-          "estimatedValue": 127,
+          "estimatedValue": 142,
           "trend": "stable",
-          "qtySold": 8
+          "qtySold": 12
         },
         "complete": {
-          "estimatedValue": 70,
+          "estimatedValue": 68,
           "trend": "stable",
-          "qtySold": 20
+          "qtySold": 24
         },
         "incomplete": {
-          "estimatedValue": 40,
+          "estimatedValue": 39,
           "trend": "falling"
         }
       },
       "analysis": {
         "sealed": {
-          "estimatedValue": 127,
-          "recommendedListPrice": 137,
+          "estimatedValue": 142,
+          "recommendedListPrice": 153,
           "recommendation": "SELL",
           "reasoning": "Retired set with real secondary-market sales on BrickLink"
         }
       },
       "priceSource": "BrickLink sold, last 6 months",
-      "priceUpdated": "2026-11-30"
+      "priceUpdated": "2026-12-25"
     },
     {
       "number": "75283",
